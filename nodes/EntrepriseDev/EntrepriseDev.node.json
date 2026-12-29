@@ -1,0 +1,10 @@
+{
+	"node": "n8n-nodes-entreprise-dev.entrepriseDev",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Data & Storage", "Finance & Accounting"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://entreprise.dev/integrations/n8n" }],
+		"primaryDocumentation": [{ "url": "https://entreprise.dev/integrations/n8n" }]
+	}
+}

@@ -1,0 +1,52 @@
+{
+	"name": "n8n-nodes-entreprise-dev",
+	"version": "1.0.0",
+	"description": "Official n8n community node for Entreprise.dev: French company data (INSEE SIRENE, INPI RNE, BODACC, financials, directors, compliance & KYB).",
+	"license": "MIT",
+	"author": {
+		"name": "Entreprise.dev",
+		"email": "contact@entreprise.dev"
+	},
+	"homepage": "https://entreprise.dev/integrations/n8n",
+	"repository": "https://github.com/entreprise-dev/n8n-nodes-entreprise-dev",
+	"keywords": [
+		"n8n-community-node-package",
+		"entreprise-dev",
+		"siren",
+		"siret",
+		"insee",
+		"sirene",
+		"inpi",
+		"bodacc",
+		"kyb",
+		"france"
+	],
+	"scripts": {
+		"build": "n8n-node build",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"test": "node --test"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/EntrepriseDevApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/EntrepriseDev/EntrepriseDev.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.7.4",
+		"eslint": "9.32.0",
+		"n8n-workflow": "3.7.3",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
